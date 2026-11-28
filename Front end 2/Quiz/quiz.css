@@ -1,0 +1,113 @@
+:root {
+    --cor-amarelo-principal: #F7E948;
+    --cor-amarelo-claro: #FFF360;
+    --cor-vermelho-principal: #E63A3A;
+    --cor-vermelho-hover: #F44336;
+    --cor-marrom-principal: #B47A3D;
+    --cor-marrom-escuro: #744700;
+    --cor-azul-claro: #7EB5E8;
+    --cor-branco: #FFFFFF;
+}
+
+* {
+    border: 0;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.pagina-quiz {
+    background-color: var(--cor-azul-claro);
+    color: var(--cor-marrom-escuro);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+}
+
+.form-cadastro,
+.container-questao {
+    background-color: var(--cor-amarelo-principal);
+    border: 2px solid var(--cor-marrom-escuro);
+    border-radius: 8px;
+    padding: 20px;
+    width: 100%;
+    max-width: 450px;
+}
+
+.questao {
+    display: none;
+}
+
+.campo-nome {
+    width: 100%;
+    padding: 10px;
+    margin: 12px 0;
+    border: 1px solid var(--cor-marrom-escuro);
+    border-radius: 4px;
+    background-color: var(--cor-branco);
+}
+
+.mensagem-erro {
+    display: block;
+    margin-top: 8px;
+    color: var(--cor-vermelho-principal);
+}
+
+.texto-questao {
+    margin: 8px 0 16px;
+}
+
+#itens p {
+    background-color: var(--cor-branco);
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid var(--cor-marrom-principal);
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+#itens p:hover {
+    background-color: var(--cor-amarelo-claro);
+}
+
+#itens p.selecionada {
+    background-color: #4CAF50;
+    color: var(--cor-branco);
+    border-color: #388E3C;
+    font-weight: bold;
+}
+
+.controles-navegacao {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 16px;
+}
+
+.butao {
+    padding: 10px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    color: var(--cor-branco);
+    background-color: var(--cor-marrom-principal);
+    transition: opacity 0.2s ease, background-color 0.2s ease;
+}
+
+.butao:disabled {
+    background-color: gray;
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.botao-comecar,
+.botao-enviar {
+    background-color: var(--cor-vermelho-principal);
+}
+
+.botao-comecar:hover,
+.botao-enviar:hover {
+    background-color: var(--cor-vermelho-hover);
+}

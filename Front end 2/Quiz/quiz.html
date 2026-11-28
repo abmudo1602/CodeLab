@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="quiz.css">
+</head>
+<body class="pagina-quiz">
+    <form class="form-cadastro" id="cadastro">
+        <h3 class="titulo-cadastro digite-Nome">Digite o seu nome</h3>
+        <input 
+            class="campo-nome"
+            id="inputNome"
+            placeholder="Máximo de 10 digitos"
+            type="text"
+            enterkeyhint="send">
+            <br>
+        <button
+            class="butao botao-comecar"
+            id="butaoComecar"
+            type="button"
+            onclick="validarNome()">Começar</button>
+            <br>
+        <span class="mensagem-erro" id="avisoErro"></span>
+    </form>
+   
+    <div class="questao container-questao" id="questao">
+        <h2 class="numero-questao" id="numeroQuestao"></h2>
+        <h3 class="texto-questao" id="textoQuestao"></h3>
+
+        <div class="questoes lista-opcoes" id="itens"></div>
+
+        <div class="controles-navegacao">
+            <button class="butao botao-voltar" id="butaoVoltar" onclick="voltarQuestao()">Voltar</button>
+            <button class="butao botao-enviar" id="enviarRespostas" onclick="enviarResposta()">Enviar Respostas</button>
+            <button class="butao botao-avancar" id="avancar" onclick="proximaQuestao()">Avançar</button>
+        </div>
+    </div>
+
+    <div class="placar" style="display: none;">
+        <h1 class="titulo-placar">Placar</h1>
+    </div>
+
+    <script src="../Quiz/quiz.js"></script>
+</body>
+</html>
